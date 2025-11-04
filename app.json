@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Geolocalização Mapas",
+    "slug": "geolocalizacao-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTabletMode": true
+    },
+    "android": {
+      "useNextNotificationFormat": true,
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.geolocalizacao.app"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Permitir que o app acesse sua localização"
+        }
+      ]
+    ]
+  }
+}
